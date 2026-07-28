@@ -35,3 +35,7 @@ h1 {
   text-align: center;
   text-shadow: 0 0 10px rgba(255, 231, 0, 0.3);
 }
+
+.hidden {
+  display: none !important;
+}

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BananaChat - package</title>
     <script src="js/starterPack.js"></script>
+    <script src="js/packageLogic.js" defer></script>
 
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/package.css">
@@ -38,8 +39,8 @@
                 <textarea id="pkg-message" placeholder="Write your message..."></textarea>
             </div>
 
-            <div class="field">
-                <label for="pkg-file">File</label>
+            <div class="field hidden" id="file-field">
+                <label for="pkg-file" id="pkg-file-name">File</label>
                 <div class="file-input">
                     <input id="pkg-file" type="file">
                     <label for="pkg-file" class="file-input__label">Choose your file</label>
