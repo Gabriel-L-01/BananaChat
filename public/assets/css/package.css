@@ -1,0 +1,132 @@
+.package-form {
+  width: 100%;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.divider {
+  border: none;
+  border-top: 2px solid var(--text-color);
+  opacity: 0.6;
+  margin: 4px 0;
+}
+
+.field-row {
+  display: flex;
+  gap: 20px;
+}
+
+.field-row .field {
+  flex: 1;
+}
+
+.field-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  color: var(--secondary-color);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.field input[type="text"],
+.field textarea {
+  background-color: transparent;
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border-radius: 2px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input[type="text"]:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 8px rgba(255, 231, 0, 0.35);
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--text-color);
+  opacity: 0.5;
+}
+
+.field textarea {
+  min-height: 160px;
+  resize: vertical;
+}
+
+.file-input {
+  position: relative;
+  border: 2px solid var(--text-color);
+  border-radius: 2px;
+}
+
+.file-input input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.file-input__label {
+  display: block;
+  text-align: center;
+  padding: 10px 12px;
+  font-size: 0.85rem;
+  color: var(--text-color);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.file-input:hover .file-input__label {
+  color: var(--primary-color);
+  opacity: 1;
+}
+
+.send-btn {
+  align-self: center;
+  background-color: transparent;
+  border: 2px solid var(--primary-color);
+  color: var(--primary-color);
+  padding: 12px 48px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  box-shadow: 0 0 15px var(--primary-color);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .field-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+}

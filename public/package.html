@@ -5,9 +5,51 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BananaChat - package</title>
     <script src="js/starterPack.js"></script>
+
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/package.css">
 </head>
 <body>
 
+    <h1>Packager</h1>
+
+    <main class="package-form">
+        <section class="field-row">
+            <div class="field">
+                <label for="pkg-id">ID</label>
+                <input id="pkg-id" type="text" placeholder="0000" title="Write username of the user you want to send a package to.">
+            </div>
+            <div class="field">
+                <label for="pkg-token">Token</label>
+                <input id="pkg-token" type="text" placeholder="••••••••" title="Write token of the user you want to send a package to.">
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="field-stack">
+            <div class="field">
+                <label for="pkg-title">Title</label>
+                <input id="pkg-title" type="text" placeholder="Package title">
+            </div>
+
+            <div class="field">
+                <label for="pkg-message">Message</label>
+                <textarea id="pkg-message" placeholder="Write your message..."></textarea>
+            </div>
+
+            <div class="field">
+                <label for="pkg-file">File</label>
+                <div class="file-input">
+                    <input id="pkg-file" type="file">
+                    <label for="pkg-file" class="file-input__label">Choose your file</label>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <button type="submit" class="send-btn">Send</button>
+    </main>
 </body>
 </html>
